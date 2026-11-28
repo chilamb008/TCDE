@@ -1,0 +1,6 @@
+edge_id,source_resource,target_resource,relationship_type,evidence_locator,confidence
+edge_0001,tc_0015,tc_0020,6,ThamizhiMorph paper evaluates parser output against Tamil UD treebank,2
+edge_0002,tc_0027,tc_0009,1,IndicNER model card states training data mined from Samanantar/BPCC-lineage corpus,1
+edge_0003,tc_0016,tc_0008,6,GPE paper benchmarks tokenization on Samanantar corpus (AI4Bharat corpus family),1
+edge_0004,tc_0028,tc_0001,5,"Naamapadam produced under AI4Bharat program, extending its corpus/tooling lineage",1
+edge_0005,tc_0032,tc_0034,4,"IndicXlit and IndicTrans2 both part of AI4Bharat's Indic NLP suite, sharing tokenizer conventions (IndicTransToolkit)",1

@@ -1,0 +1,24 @@
+LICENSE — PLACEHOLDER, PENDING AUTHOR CONFIRMATION
+====================================================
+
+No license choice has been specified for this repository. A license has
+NOT been finalised and this file must be replaced before public release
+or journal submission, since license selection is a substantive decision
+(it affects reuse rights, journal data-availability requirements, and
+compatibility with upstream sources such as AI4Bharat, LDC-IL, and others
+catalogued in institutions.csv) and should not be made silently on the
+author's behalf.
+
+Common conventions for a dataset + code package of this kind:
+
+  - Code (analysis.py, TCED_Analysis.ipynb): MIT License or Apache 2.0
+  - Data (resources.csv, institutions.csv, relationships.csv,
+    output/tables, output/figures): CC BY 4.0 (Creative Commons
+    Attribution 4.0 International), which is the most common choice for
+    research datasets and is compatible with most journal
+    data-availability policies.
+
+Before release, replace this file with the full text of the chosen
+license(s) — a dual-license split (one file for code, one for data, e.g.
+LICENSE-CODE and LICENSE-DATA) is common practice and may be advisable
+here given the mix of code and cataloguing data.

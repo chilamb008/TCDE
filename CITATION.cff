@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: >-
+  If you use this dataset or analysis package, please cite it as below.
+  FIELDS MARKED "TODO" MUST BE COMPLETED BY THE AUTHOR BEFORE RELEASE —
+  they have not been supplied in this conversation and are not invented
+  here.
+title: "TCED: Tamil Computing Ecosystem Dataset"
+version: "1.1"
+date-released: "TODO: release date"
+authors:
+  - family-names: "TODO"
+    given-names: "TODO"
+    affiliation: "Sona College of Arts and Science, Salem, Tamil Nadu — affiliated to Periyar University"
+    orcid: "TODO: ORCID iD, if available"
+repository-code: "TODO: GitHub repository URL"
+license: "TODO — see LICENSE (unresolved)"
+keywords:
+  - Tamil computing
+  - language resources
+  - low-resource languages
+  - NLP dataset
+  - digital humanities
+  - Tamil NLP
+abstract: >-
+  A checksum-verified catalogue of 38 Tamil computing resources across 18
+  institutions and 5 inter-resource relationships, with a reproducible
+  analysis pipeline computing six locked ecosystem indicators: Repository
+  Coverage, License Rate, Standardization Rate, Active Maintenance Rate,
+  Resource Reuse Rate, and Network Density.
+preferred-citation:
+  type: article
+  title: "TODO: final manuscript title"
+  authors:
+    - family-names: "TODO"
+      given-names: "TODO"
+  journal: "Language Resources and Evaluation"
+  year: "TODO"
+  volume: "TODO"
+  issue: "TODO"
+  doi: "TODO"

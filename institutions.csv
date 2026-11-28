@@ -1,0 +1,19 @@
+institution_id,institution_name,institution_type,country,website
+inst_0001,AI4Bharat,2,India,ai4bharat.iitm.ac.in
+inst_0002,University of Jaffna,0,Sri Lanka,UNKNOWN
+inst_0003,Ezhil Language Foundation,2,UNKNOWN,UNKNOWN
+inst_0004,Linguistic Data Consortium for Indian Languages (LDC-IL),1,India,data.ldcil.org
+inst_0005,Meta AI,3,USA,ai.meta.com
+inst_0006,Sarvam AI,3,India,sarvam.ai
+inst_0007,The School of AI,2,India,theschoolofai.in
+inst_0008,Mozilla Foundation,2,USA,mozilla.org
+inst_0009,AU-KBC Research Centre (Anna University),0,India,au-kbc.org
+inst_0010,Unaffiliated/Individual GitHub Contributor,4,UNKNOWN,UNKNOWN
+inst_0011,IBM Research,3,UNKNOWN,research.ibm.com
+inst_0012,Hugging Face,3,USA,huggingface.co
+inst_9999,UNKNOWN/Not Verified,9,UNKNOWN,UNKNOWN
+inst_0013,"Centre for Indian Language Technology (CFILT), IIT Bombay",0,India,cfilt.iitb.ac.in
+inst_0014,Indian Institute of Technology Kanpur (IIT Kanpur),0,India,iitk.ac.in
+inst_0015,"Indian Institute of Science (IISc), Bangalore",0,India,iisc.ac.in
+inst_0016,Praxel Ventures,3,India,praxel.in
+inst_0017,UNITAR International University,0,Malaysia,unitar.my
